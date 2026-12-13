@@ -13,7 +13,7 @@ A classical **computer vision** pipeline that detects road lane markings in dash
 
 ![Lane change detection demo](demo/preview.gif)
 
-*A 12-second preview: the system tracks both lane lines and flags a right lane change.*
+*A 7-second preview: the system tracks both lane lines and flags a right lane change.*
 
 **Full demo video (4 minutes, 720p):** [`demo/lane_change_demo.mp4`](demo/lane_change_demo.mp4). On that page, click **View raw** to download or play it.
 
@@ -107,7 +107,7 @@ Lane-Change-Detection/
 ├── requirements.txt
 └── demo/
     ├── lane_change_demo.mp4      # 4-minute annotated output (720p, H.264)
-    └── preview.gif               # 12-second preview used in this README
+    └── preview.gif               # 7-second preview used in this README
 ```
 
 ## Limitations and future work
